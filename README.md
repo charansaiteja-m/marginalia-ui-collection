@@ -7,6 +7,8 @@
 
 Marginalia demonstrates four interactive study interfaces in HTML, CSS and vanilla JavaScript. All explanations come from a local question bank.
 
+[Try the four study templates](https://charansaiteja-m.github.io/marginalia-ui-collection/)
+
 ## Open the project
 
 Download or clone the repository and open `index.html` in a browser. Select any template on the home page. No server, account or packages are required.
@@ -34,5 +36,3 @@ Study Chat uses a dark conversation workspace. Prompt Library uses a lime-accent
 ## GitHub workflow
 
 Use the repository’s **Pull requests** tab to see the original Study Chat contribution, the mobile fix and the expansion to four templates.
-
-
