@@ -36,3 +36,40 @@ Study Chat uses a dark conversation workspace. Prompt Library uses a lime-accent
 ## GitHub workflow
 
 Use the repository’s **Pull requests** tab to see the original Study Chat contribution, the mobile fix and the expansion to four templates.
+
+## Problem statement and objectives
+Study notes, search, flashcards and planning are often fragmented. Marginalia demonstrates four focused, responsive study-interface patterns.
+
+## Project features and technology stack
+Study Chat, Prompt Library, Flashcards and Revision Planner use HTML, CSS, vanilla JavaScript and a local question bank. These are interactive AI-style templates, not live AI services.
+
+## Frontend and backend architecture
+The gallery links to standalone template pages. Shared styles and local study data drive the interfaces in the browser. No backend server is implemented.
+
+## Supabase integration and database schema
+Not applicable to this UI template assignment. No online database is implemented.
+
+## Authentication and authorization
+No user registration, login or account sessions are implemented.
+
+## API endpoints and AI integration
+No server API or live LLM integration. Responses are based on the local question bank.
+
+## Project folder structure
+- `index.html` — gallery.
+- `study-chat.html`, `prompt-library.html`, `flashcards.html`, `revision-planner.html` — templates.
+- `style.css`, `themes.css`, `gallery.css` — styles.
+- `topics.js` — study data.
+- `previews/` — interface screenshots.
+
+## Installation and environment variables
+Open `index.html` after cloning/downloading. No packages, keys or environment variables required.
+
+## Application screenshots and deployment
+See existing Previews above. [GitHub Pages site](https://charansaiteja-m.github.io/marginalia-ui-collection/).
+
+## Future enhancements
+Expanded study content, accessibility checks, progress persistence and optional authenticated backend/AI integration.
+
+## References and documentation
+See Design references above and [MDN Web Docs](https://developer.mozilla.org/en-US/).
